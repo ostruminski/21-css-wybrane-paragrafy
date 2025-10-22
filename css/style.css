@@ -1,0 +1,16 @@
+p
+{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+}
+
+.bluebckg
+{
+    background-color: blue;
+}
+
+.opacity50
+{
+    opacity: 50%;
+}
